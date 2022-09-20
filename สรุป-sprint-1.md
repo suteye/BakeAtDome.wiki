@@ -1,5 +1,5 @@
 # Sprint 1
-ใน Sprint 1 ได้มีการเก็บ requirement จากร้าน Bake@Dome ที่ต้องการ โดยมี Feature ดังต่อไปนี้
+ใน Sprint 1 ได้มีการเก็บ Requirement จากร้าน Bake@Dome โดยมี Feature ดังต่อไปนี้
 
 
 1. การนับ Stock สินค้า
