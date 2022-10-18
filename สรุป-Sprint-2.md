@@ -3,7 +3,7 @@
 ***
 
 # Scrum meeting
-  # Scrum Meeting ประจำวันพุธที่ 5/10/22
+## Scrum Meeting ประจำวันพุธที่ 5/10/22
 
 * เลือก sprint goal ของ sprint 2
 * merge Sale-Pages กับ Main
