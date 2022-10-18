@@ -33,7 +33,8 @@
 
 # Scrum Meeting ประจำวันเสาร์ที่ 15/10/22
 
-* ต
+* Dev อาย ทำหน้า login ได้แล้ว แต่ยังไม่มีแยกตามประเภทผู้ใช้ โดยเก็บ username และ password ไว้ใน google sheets
+* Dev อาย มี plan ว่าจะทำ JWT
 
 # Scrum Meeting ประจำวันจันทร์ที่ 17/10/22
 
