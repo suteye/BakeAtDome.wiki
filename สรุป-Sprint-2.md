@@ -48,7 +48,7 @@
 มีการดำเนินงานแบ่งตามหน้าที่ดังนี้
 
 * Developer
-  * (สุธิมา - 8) frontend และ backend ในส่วนของการ login
+  * (สุธิมา - 8) frontend และ backend ในส่วนของการ login 
   * (ชนม์ชนก - 8) frontend หน้าขาย ประวัติการขาย สต็อก และพนักงาน
 
 * Quality Assurance
