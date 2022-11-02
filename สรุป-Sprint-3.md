@@ -22,7 +22,7 @@
   * ติดปัญหาการ Test ในส่วนของการเรียก Render
 
 ## Scrum Meeting ประจำวันจันทร์ที่ 31/10/22
-* งดสำหรับเข้าร่วม DCU
+* งดสำหรับเข้าร่วม TU-DCU Brain Computer Interface Workshop Session 1
 
 # Sprint Review with Stakeholder & Product Owner
 ## Meeting ประจำวันพฤหัสบดีที่ 20/10/22
