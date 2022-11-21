@@ -37,6 +37,22 @@
 ## Scrum Meeting ประจำวันพุธที่ 9/11/22
 * เตรียมตัวพบพี่พนักงานในวันพฤหัสบดีที่ 10/11/22 โดยการทดสอบระบบกันภายในทีมอีกรอบ
 
+## Scrum Meeting ประจำวันจันทร์ที่ 21/11/22
+eye
+- แก้ employee ตรงส่วนที่แก้รหัส ก็สามารถใช้รหัสได้แล้ว
+- backend ในส่วนของ stock เกิด error Warning: [antd: Form.Item] children is array of render props cannot have name. เกิดตอนบันทึกข้อมูล (post ข้อมูลไป)
+
+tan
+- เสร็จสิ้นภารกิจ frontend
+- อาจจะรับงานในส่วน backend เพิ่ม (คุยกับอาย)
+
+gail & bright
+ยังไม่สามารถ test ในส่วนการ render 
+- อาจลองกลับมาใช้ protector
+
+vara
+- เริ่มเขียนตาม spec ที่กำหนดไว้
+
 # Sprint Review with Stakeholder & Product Owner
 
 นัดคุยกับ Stakeholder และ Product Owner ทุก ๆ 2 สัปดาห์ ในวันพฤหัสบดี ช่วงเวลาจะตกลงกันอีกที
